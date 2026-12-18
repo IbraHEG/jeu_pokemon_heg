@@ -1,0 +1,382 @@
+{
+  "Eau": {
+    "Soleil": {
+      "pokemon": "Piplup",
+      "pokemon_fr": "Tiplouf"
+    },
+    "Nuageux": {
+      "pokemon": "Clauncher",
+      "pokemon_fr": "Flingouste"
+    },
+    "Brouillard": {
+      "pokemon": "Dracovish",
+      "pokemon_fr": "Hydragon"
+    },
+    "Bruine": {
+      "pokemon": "Magikarp",
+      "pokemon_fr": "Magicarpe"
+    },
+    "Pluie": {
+      "pokemon": "Tatsugiri-curly",
+      "pokemon_fr": "Nigirigon"
+    },
+    "Neige": {
+      "pokemon": "Spheal",
+      "pokemon_fr": "Obalie"
+    },
+    "Tempête de neige": {
+      "pokemon": "Palkia",
+      "pokemon_fr": "Palkia"
+    },
+    "Orage": {
+      "pokemon": "Jellicent",
+      "pokemon_fr": "Moyade"
+    },
+    "Grêle": {
+      "pokemon": "Alomomola",
+      "pokemon_fr": "Mamanbo"
+    }
+  },
+  "Forêt": {
+    "Soleil": {
+      "pokemon": "Tropius",
+      "pokemon_fr": "Tropius"
+    },
+    "Nuageux": {
+      "pokemon": "Simisage",
+      "pokemon_fr": "Feuiloutan"
+    },
+    "Brouillard": {
+      "pokemon": "Slaking",
+      "pokemon_fr": "Monaflèmit"
+    },
+    "Bruine": {
+      "pokemon": "Quilladin",
+      "pokemon_fr": "Boguérisse"
+    },
+    "Pluie": {
+      "pokemon": "Galvantula",
+      "pokemon_fr": "Mygavolt"
+    },
+    "Neige": {
+      "pokemon": "Pachirisu",
+      "pokemon_fr": "Pachirisu"
+    },
+    "Tempête de neige": {
+      "pokemon": "Virizion",
+      "pokemon_fr": "Viridium"
+    },
+    "Orage": {
+      "pokemon": "Pikachu",
+      "pokemon_fr": "Pikachu"
+    },
+    "Grêle": {
+      "pokemon": "Snivy",
+      "pokemon_fr": "Vipélierre"
+    }
+  },
+  "Marais": {
+    "Soleil": {
+      "pokemon": "Stunky",
+      "pokemon_fr": "Moufouette"
+    },
+    "Nuageux": {
+      "pokemon": "Bulbasaur",
+      "pokemon_fr": "Bulbizarre"
+    },
+    "Brouillard": {
+      "pokemon": "Shedinja",
+      "pokemon_fr": "Munja"
+    },
+    "Bruine": {
+      "pokemon": "Garbodor",
+      "pokemon_fr": "Miasmax"
+    },
+    "Pluie": {
+      "pokemon": "Yanma",
+      "pokemon_fr": "Yanma"
+    },
+    "Neige": {
+      "pokemon": "Wo-Chien",
+      "pokemon_fr": "Chongjian"
+    },
+    "Tempête de neige": {
+      "pokemon": "Seismitoad",
+      "pokemon_fr": "Crapustule"
+    },
+    "Orage": {
+      "pokemon": "Carnivine",
+      "pokemon_fr": "Vortente"
+    },
+    "Grêle": {
+      "pokemon": "Clodsire",
+      "pokemon_fr": "Terraiste"
+    }
+  },
+  "Champs": {
+    "Soleil": {
+      "pokemon": "Mudsdale",
+      "pokemon_fr": "Bourrinos"
+    },
+    "Nuageux": {
+      "pokemon": "Cutiefly",
+      "pokemon_fr": "Bombydou"
+    },
+    "Brouillard": {
+      "pokemon": "Xerneas",
+      "pokemon_fr": "Xerneas"
+    },
+    "Bruine": {
+      "pokemon": "Applin",
+      "pokemon_fr": "Verpom"
+    },
+    "Pluie": {
+      "pokemon": "Cherubi",
+      "pokemon_fr": "Ceribou"
+    },
+    "Neige": {
+      "pokemon": "Combee",
+      "pokemon_fr": "Apitrini"
+    },
+    "Tempête de neige": {
+      "pokemon": "Butterfree",
+      "pokemon_fr": "Papilusion"
+    },
+    "Orage": {
+      "pokemon": "Mareep",
+      "pokemon_fr": "Wattouat"
+    },
+    "Grêle": {
+      "pokemon": "Budew",
+      "pokemon_fr": "Rozbouton"
+    }
+  },
+  "Neige": {
+    "Soleil": {
+      "pokemon": "Sneasel",
+      "pokemon_fr": "Farfuret"
+    },
+    "Nuageux": {
+      "pokemon": "Eiscue-ice",
+      "pokemon_fr": "Bekaglaçon"
+    },
+    "Brouillard": {
+      "pokemon": "Regice",
+      "pokemon_fr": "Regice"
+    },
+    "Bruine": {
+      "pokemon": "Lapras",
+      "pokemon_fr": "Lokhlass"
+    },
+    "Pluie": {
+      "pokemon": "Dewgong",
+      "pokemon_fr": "Lamantine"
+    },
+    "Neige": {
+      "pokemon": "Delibird",
+      "pokemon_fr": "Cadoizo"
+    },
+    "Tempête de neige": {
+      "pokemon": "Mamoswine",
+      "pokemon_fr": "Mammochon"
+    },
+    "Orage": {
+      "pokemon": "Glalie",
+      "pokemon_fr": "Oniglali"
+    },
+    "Grêle": {
+      "pokemon": "Baxcalibur",
+      "pokemon_fr": "Glaivodo"
+    }
+  },
+  "Montagne": {
+    "Soleil": {
+      "pokemon": "Klawf",
+      "pokemon_fr": "Craparoi"
+    },
+    "Nuageux": {
+      "pokemon": "Excadrill",
+      "pokemon_fr": "Minotaupe"
+    },
+    "Brouillard": {
+      "pokemon": "Conkeldurr",
+      "pokemon_fr": "Bétochef"
+    },
+    "Bruine": {
+      "pokemon": "Tyrunt",
+      "pokemon_fr": "Ptyranidur"
+    },
+    "Pluie": {
+      "pokemon": "Dugtrio",
+      "pokemon_fr": "Triopikeur"
+    },
+    "Neige": {
+      "pokemon": "Golem",
+      "pokemon_fr": "Grolem"
+    },
+    "Tempête de neige": {
+      "pokemon": "Onix",
+      "pokemon_fr": "Onix"
+    },
+    "Orage": {
+      "pokemon": "Rhydon",
+      "pokemon_fr": "Rhinoféros"
+    },
+    "Grêle": {
+      "pokemon": "Heatran",
+      "pokemon_fr": "Heatran"
+    }
+  },
+  "Océan": {
+    "Soleil": {
+      "pokemon": "Pyukumuku",
+      "pokemon_fr": "Concombaffe"
+    },
+    "Nuageux": {
+      "pokemon": "Wailmer",
+      "pokemon_fr": "Wailmer"
+    },
+    "Brouillard": {
+      "pokemon": "Palafin-zero",
+      "pokemon_fr": "Superdofin"
+    },
+    "Bruine": {
+      "pokemon": "Dondozo",
+      "pokemon_fr": "Oyacata"
+    },
+    "Pluie": {
+      "pokemon": "Staryu",
+      "pokemon_fr": "Stari"
+    },
+    "Neige": {
+      "pokemon": "Relicanth",
+      "pokemon_fr": "Relicanth"
+    },
+    "Tempête de neige": {
+      "pokemon": "Whiscash",
+      "pokemon_fr": "Barbicha"
+    },
+    "Orage": {
+      "pokemon": "Horsea",
+      "pokemon_fr": "Hypotrempe"
+    },
+    "Grêle": {
+      "pokemon": "Kyogre",
+      "pokemon_fr": "Kyogre"
+    }
+  },
+  "Ville": {
+    "Soleil": {
+      "pokemon": "Porygon2",
+      "pokemon_fr": "Porygon2"
+    },
+    "Nuageux": {
+      "pokemon": "Snorlax",
+      "pokemon_fr": "Ronflex"
+    },
+    "Brouillard": {
+      "pokemon": "Sinistea",
+      "pokemon_fr": "Théffroi"
+    },
+    "Bruine": {
+      "pokemon": "Sawk",
+      "pokemon_fr": "Karaclée"
+    },
+    "Pluie": {
+      "pokemon": "Herdier",
+      "pokemon_fr": "Ponchien"
+    },
+    "Neige": {
+      "pokemon": "Hitmonchan",
+      "pokemon_fr": "Tygnon"
+    },
+    "Tempête de neige": {
+      "pokemon": "Stakataka",
+      "pokemon_fr": "Ama-Ama"
+    },
+    "Orage": {
+      "pokemon": "Tranquill",
+      "pokemon_fr": "Colombeau"
+    },
+    "Grêle": {
+      "pokemon": "Smeargle",
+      "pokemon_fr": "Queulorior"
+    }
+  },
+  "Désert": {
+    "Soleil": {
+      "pokemon": "Charizard",
+      "pokemon_fr": "Dracaufeu"
+    },
+    "Nuageux": {
+      "pokemon": "Cacturne",
+      "pokemon_fr": "Cacturne"
+    },
+    "Brouillard": {
+      "pokemon": "Flygon",
+      "pokemon_fr": "Libégon"
+    },
+    "Bruine": {
+      "pokemon": "Centiskorch",
+      "pokemon_fr": "Scolocendre"
+    },
+    "Pluie": {
+      "pokemon": "Hippowdon",
+      "pokemon_fr": "Hippodocus"
+    },
+    "Neige": {
+      "pokemon": "Sandygast",
+      "pokemon_fr": "Bacabouh"
+    },
+    "Tempête de neige": {
+      "pokemon": "Groudon",
+      "pokemon_fr": "Groudon"
+    },
+    "Orage": {
+      "pokemon": "Volcarona",
+      "pokemon_fr": "Pyrax"
+    },
+    "Grêle": {
+      "pokemon": "Silicobra",
+      "pokemon_fr": "Dunaja"
+    }
+  },
+  "Nuage": {
+    "Soleil": {
+      "pokemon": "Cosmog",
+      "pokemon_fr": "Cosmog"
+    },
+    "Nuageux": {
+      "pokemon": "Rayquaza",
+      "pokemon_fr": "Rayquaza"
+    },
+    "Brouillard": {
+      "pokemon": "Cosmog",
+      "pokemon_fr": "Cosmog"
+    },
+    "Bruine": {
+      "pokemon": "Enamorus-Therian",
+      "pokemon_fr": "Amovénus"
+    },
+    "Pluie": {
+      "pokemon": "Enamorus-Therian",
+      "pokemon_fr": "Amovénus"
+    },
+    "Neige": {
+      "pokemon": "Rayquaza",
+      "pokemon_fr": "Rayquaza"
+    },
+    "Tempête de neige": {
+      "pokemon": "Rayquaza",
+      "pokemon_fr": "Rayquaza"
+    },
+    "Orage": {
+      "pokemon": "Cosmog",
+      "pokemon_fr": "Cosmog"
+    },
+    "Grêle": {
+      "pokemon": "Enamorus-Therian",
+      "pokemon_fr": "Amovénus"
+    }
+  }
+}

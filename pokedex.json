@@ -1,0 +1,590 @@
+{
+    "Piplup": {
+        "name_fr": "Tiplouf",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Soleil"
+    },
+    "Clauncher": {
+        "name_fr": "Flingouste",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Nuageux"
+    },
+    "Dracovish": {
+        "name_fr": "Hydragon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Brouillard"
+    },
+    "Magikarp": {
+        "name_fr": "Magicarpe",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Bruine"
+    },
+    "Tatsugiri": {
+        "name_fr": "Nigirigon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Pluie"
+    },
+    "Spheal": {
+        "name_fr": "Obalie",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Neige"
+    },
+    "Palkia": {
+        "name_fr": "Palkia",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Tempête de neige"
+    },
+    "Jellicent": {
+        "name_fr": "Moyade",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Orage"
+    },
+    "Alomomola": {
+        "name_fr": "Mamanbo",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Eau",
+        "meteo": "Grêle"
+    },
+    "Tropius": {
+        "name_fr": "Tropius",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Soleil"
+    },
+    "Simisage": {
+        "name_fr": "Feuiloutan",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Nuageux"
+    },
+    "Slaking": {
+        "name_fr": "Monaflèmit",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Brouillard"
+    },
+    "Quilladin": {
+        "name_fr": "Boguérisse",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Bruine"
+    },
+    "Galvantula": {
+        "name_fr": "Mygavolt",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Pluie"
+    },
+    "Pachirisu": {
+        "name_fr": "Pachirisu",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Neige"
+    },
+    "Virizion": {
+        "name_fr": "Viridium",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Tempête de neige"
+    },
+    "Pikachu": {
+        "name_fr": "Pikachu",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Orage"
+    },
+    "Snivy": {
+        "name_fr": "Vipélierre",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Forêt",
+        "meteo": "Grêle"
+    },
+    "Stunky": {
+        "name_fr": "Moufouette",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Soleil"
+    },
+    "Bulbasaur": {
+        "name_fr": "Bulbizarre",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Nuageux"
+    },
+    "Shedinja": {
+        "name_fr": "Munja",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Brouillard"
+    },
+    "Garbodor": {
+        "name_fr": "Miasmax",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Bruine"
+    },
+    "Yanma": {
+        "name_fr": "Yanma",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Pluie"
+    },
+    "Wo-Chien": {
+        "name_fr": "Chongjian",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Neige"
+    },
+    "Seismitoad": {
+        "name_fr": "Crapustule",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Tempête de neige"
+    },
+    "Carnivine": {
+        "name_fr": "Vortente",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Orage"
+    },
+    "Clodsire": {
+        "name_fr": "Terraiste",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Marais",
+        "meteo": "Grêle"
+    },
+    "Mudsdale": {
+        "name_fr": "Bourrinos",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Soleil"
+    },
+    "Cutiefly": {
+        "name_fr": "Bombydou",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Nuageux"
+    },
+    "Xerneas": {
+        "name_fr": "Xerneas",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Brouillard"
+    },
+    "Applin": {
+        "name_fr": "Verpom",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Bruine"
+    },
+    "Cherubi": {
+        "name_fr": "Ceribou",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Pluie"
+    },
+    "Combee": {
+        "name_fr": "Apitrini",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Neige"
+    },
+    "Butterfree": {
+        "name_fr": "Papilusion",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Tempête de neige"
+    },
+    "Mareep": {
+        "name_fr": "Wattouat",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Orage"
+    },
+    "Budew": {
+        "name_fr": "Rozbouton",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Champs",
+        "meteo": "Grêle"
+    },
+    "Sneasel": {
+        "name_fr": "Farfuret",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Soleil"
+    },
+    "Eiscue": {
+        "name_fr": "Bekaglaçon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Nuageux"
+    },
+    "Regice": {
+        "name_fr": "Regice",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Brouillard"
+    },
+    "Lapras": {
+        "name_fr": "Lokhlass",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Bruine"
+    },
+    "Dewgong": {
+        "name_fr": "Lamantine",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Pluie"
+    },
+    "Delibird": {
+        "name_fr": "Cadoizo",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Neige"
+    },
+    "Mamoswine": {
+        "name_fr": "Mammochon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Tempête de neige"
+    },
+    "Glalie": {
+        "name_fr": "Oniglali",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Orage"
+    },
+    "Baxcalibur": {
+        "name_fr": "Glaivodo",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Neige",
+        "meteo": "Grêle"
+    },
+    "Klawf": {
+        "name_fr": "Craparoi",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Soleil"
+    },
+    "Excadrill": {
+        "name_fr": "Minotaupe",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Nuageux"
+    },
+    "Conkeldurr": {
+        "name_fr": "Bétochef",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Brouillard"
+    },
+    "Tyrunt": {
+        "name_fr": "Ptyranidur",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Bruine"
+    },
+    "Dugtrio": {
+        "name_fr": "Triopikeur",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Pluie"
+    },
+    "Golem": {
+        "name_fr": "Grolem",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Neige"
+    },
+    "Onix": {
+        "name_fr": "Onix",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Tempête de neige"
+    },
+    "Rhydon": {
+        "name_fr": "Rhinoféros",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Orage"
+    },
+    "Heatran": {
+        "name_fr": "Heatran",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Montagne",
+        "meteo": "Grêle"
+    },
+    "Pyukumuku": {
+        "name_fr": "Concombaffe",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Soleil"
+    },
+    "Wailmer": {
+        "name_fr": "Wailmer",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Nuageux"
+    },
+    "Palafin": {
+        "name_fr": "Superdofin",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Brouillard"
+    },
+    "Dondozo": {
+        "name_fr": "Oyacata",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Bruine"
+    },
+    "Staryu": {
+        "name_fr": "Stari",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Pluie"
+    },
+    "Relicanth": {
+        "name_fr": "Relicanth",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Neige"
+    },
+    "Whiscash": {
+        "name_fr": "Barbicha",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Tempête de neige"
+    },
+    "Horsea": {
+        "name_fr": "Hypotrempe",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Orage"
+    },
+    "Kyogre": {
+        "name_fr": "Kyogre",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Océan",
+        "meteo": "Grêle"
+    },
+    "Porygon2": {
+        "name_fr": "Porygon2",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Soleil"
+    },
+    "Snorlax": {
+        "name_fr": "Ronflex",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Nuageux"
+    },
+    "Sinistea": {
+        "name_fr": "Théffroi",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Brouillard"
+    },
+    "Sawk": {
+        "name_fr": "Karaclée",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Bruine"
+    },
+    "Herdier": {
+        "name_fr": "Ponchien",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Pluie"
+    },
+    "Hitmonchan": {
+        "name_fr": "Tygnon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Neige"
+    },
+    "Stakataka": {
+        "name_fr": "Ama-Ama",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Tempête de neige"
+    },
+    "Tranquill": {
+        "name_fr": "Colombeau",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Orage"
+    },
+    "Smeargle": {
+        "name_fr": "Queulorior",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Ville",
+        "meteo": "Grêle"
+    },
+    "Charizard": {
+        "name_fr": "Dracaufeu",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Soleil"
+    },
+    "Cacturne": {
+        "name_fr": "Cacturne",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Nuageux"
+    },
+    "Flygon": {
+        "name_fr": "Libégon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Brouillard"
+    },
+    "Centiskorch": {
+        "name_fr": "Scolocendre",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Bruine"
+    },
+    "Hippowdon": {
+        "name_fr": "Hippodocus",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Pluie"
+    },
+    "Sandygast": {
+        "name_fr": "Bacabouh",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Neige"
+    },
+    "Groudon": {
+        "name_fr": "Groudon",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Tempête de neige"
+    },
+    "Volcarona": {
+        "name_fr": "Pyrax",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Orage"
+    },
+    "Silicobra": {
+        "name_fr": "Dunaja",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Désert",
+        "meteo": "Grêle"
+    },
+    "Cosmog": {
+        "name_fr": "Cosmog",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Nuage",
+        "meteo": "Soleil, Brouillard, Orage"
+    },
+    "Rayquaza": {
+        "name_fr": "Rayquaza",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Nuage",
+        "meteo": "Nuageux, Neige, Tempête de neige"
+    },
+    "Enamorus": {
+        "name_fr": "Amovénus",
+        "captured": false,
+        "image_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/0.png",
+        "environnement": "Nuage",
+        "meteo": "Bruine, Pluie, Grêle"
+    }
+}

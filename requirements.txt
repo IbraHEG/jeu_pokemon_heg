@@ -1,0 +1,7 @@
+# Dépendances Python externes du projet.
+requests
+flask
+fastapi
+uvicorn
+
+# Note : json et time sont inclus avec Python
