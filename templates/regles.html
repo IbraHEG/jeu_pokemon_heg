@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Règles du jeu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ffcb05;
+            color: #3b5ba9;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            border: 2px solid #3b5ba9;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: all 0.2s;
+        }
+        .back-btn:hover {
+            background-color: #3b5ba9;
+            color: #ffcb05;
+        }
+        .rules-container {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .rule-card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 5px solid #3b5ba9;
+            text-align: left;
+            line-height: 1.6;
+        }
+        .rule-card.legendary {
+            border-left-color: #ffcb05;
+        }
+        .rule-card h2 {
+            margin-top: 0;
+            color: #3b5ba9;
+            font-size: 1.3em;
+        }
+        .rule-card p {
+            margin-bottom: 0;
+        }
+        .badge-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+        .badge {
+            background-color: #e9ecef;
+            color: #333;
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            font-weight: bold;
+        }
+        .badge.secret {
+            background-color: #3b5ba9;
+            color: #ffcb05;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Règles du jeu</h1>
+        <a href="/" class="back-btn">Retourner à la Carte</a>
+    </div>
+
+    <div class="rules-container">
+        
+        <div class="rule-card">
+            <h2>But du jeu</h2>
+            <p>
+                Choisis un point sur la carte interactive et recherche-y un Pokémon. Différents types de Pokémon apparaissent en fonction de la météo et de l'environnement de la zone sélectionnée. Arriveras-tu à attraper les <strong>84 Pokémon</strong> pour compléter ton Pokédex ?
+            </p>
+        </div>
+
+        <div class="rule-card">
+            <h2>Les environnements</h2>
+            <p>
+                Le jeu propose <strong>10 types d'environnement</strong> différents, correspondant au monde réel. L'environnement a une influence sur les types de Pokémon qui y vivent :
+            </p>
+            <div class="badge-list">
+                <span class="badge">Eau</span>
+                <span class="badge">Forêt</span>
+                <span class="badge">Marais</span>
+                <span class="badge">Champs</span>
+                <span class="badge">Ville</span>
+                <span class="badge">Désert</span>
+                <span class="badge">Neige</span>
+                <span class="badge">Montagne</span>
+                <span class="badge">Océan</span>
+                <span class="badge secret">Nuage (Secret)</span>
+            </div>
+        </div>
+
+        <div class="rule-card">
+            <h2>La météo</h2>
+            <p>
+                En fonction de la météo actuelle à la position sélectionnée, les Pokémon qui acceptent de se montrer varient. Le jeu intègre <strong>9 catégories de météo</strong> :
+            </p>
+            <div class="badge-list">
+                <span class="badge">Soleil</span>
+                <span class="badge">Nuageux</span>
+                <span class="badge">Brouillard</span>
+                <span class="badge">Bruine</span>
+                <span class="badge">Pluie</span>
+                <span class="badge">Neige</span>
+                <span class="badge">Orage</span>
+                <span class="badge">Tempête de neige</span>
+                <span class="badge">Grêle</span>
+            </div>
+        </div>
+
+        <div class="rule-card legendary">
+            <h2>Les Pokémon légendaires</h2>
+            <p>
+                Chaque environnement abrite un <strong>Pokémon légendaire très rare</strong>. L'environnement secret <strong>Nuage</strong> en abrite même <strong>3 différents</strong>. Avec de la chance, vous pourrez peut-être en capturer !
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>

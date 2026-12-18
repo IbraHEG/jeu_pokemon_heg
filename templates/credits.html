@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Crédits du Jeu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ffcb05;
+            color: #3b5ba9;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            border: 2px solid #3b5ba9;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: all 0.2s;
+        }
+        .back-btn:hover {
+            background-color: #3b5ba9;
+            color: #ffcb05;
+        }
+        .credits-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .credit-card {
+            background: white;
+            border-radius: 8px;
+            padding: 25px 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-left: 5px solid #ffcb05;
+            text-align: left;
+            line-height: 1.8;
+        }
+        .credit-card h2 {
+            margin-top: 0;
+            color: #3b5ba9;
+            font-size: 1.4em;
+            border-bottom: 2px solid #f0f2f5;
+            padding-bottom: 10px;
+        }
+        .credit-section {
+            margin-bottom: 15px;
+        }
+        .credit-section strong {
+            color: #3b5ba9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Crédits</h1>
+        <a href="/" class="back-btn">Retourner à la Carte</a>
+    </div>
+
+    <div class="credits-container">
+        
+        <div class="credit-card">
+            <h2>À propos du projet</h2>
+
+            <div class="credit-section">
+                <strong>Licence du projet :</strong> Le code du jeu est sous licence MIT.
+            </div>
+
+            <div class="credit-section">
+                <strong>Visuelle de la carte du monde :</strong> Images satellites fournies par <a href="https://www.arcgis.com/home/item.html?id=2a060171c43e44888911e0d89145fd0c" target="_blank">Esri World Imagery</a>.
+            </div>
+
+            <div class="credit-section">
+                <strong>Données d'environnement :</strong> Les données d'environnement sont fournies par <a href="https://ic.imagery1.arcgis.com/arcgis/rest/services/Sentinel2_10m_LandCover/ImageServer/identify" target="_blank">Esri | Sentinel-2 Land Cover Explorer</a> un service proposé par Esri and Impact Observatory. Données sous licence CC-BY-4.0.
+            </div>
+
+            <div class="credit-section">
+                <strong>Données météo :</strong> Les données météo sont fournies par <a href="https://open-meteo.com/" target="_blank">Open-Meteo.com</a>. Données sous licence CC-BY-4.0.
+            </div>
+
+            <div class="credit-section">
+                <strong>Données Pokémon :</strong> Les données Pokémon sont fournies par <a href="https://pokeapi.co/docs/v2" target="_blank">PokéAPI</a>. Données sous licence BSD 3-Clause "New" or "Revised". Copyright (c) © 2013–2023 Paul Hallett and PokéAPI contributors (<a href="https://github.com/PokeAPI/pokeapi#contributing" target="_blank">https://github.com/PokeAPI/pokeapi#contributing</a>). Les Pokémon sont des marques commerciales de Nintendo.
+            </div>
+
+            <div class="credit-section">
+                <strong>Technologies utilisées :</strong> Python (Flask & FastAPI), HTML5, CSS3, JavaScript et Jinja2.
+            </div>
+
+            <div class="credit-section" style="margin-top: 25px; border-top: 1px solid #eee; padding-top: 15px; text-align: center; color: #777; font-size: 0.9em;">
+                <em>Ce projet est un jeu non commercial réalisé dans le cadre d'un cours à des fins pédagogiques. Tous les droits des Pokémon appartiennent à leurs propriétaires respectifs (Nintendo / Game Freak / The Pokémon Company).</em>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

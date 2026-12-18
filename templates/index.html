@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sélection GPS - OpenLayers</title>
+    <!-- CSS d'OpenLayers -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v8.2.0/ol.css">
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; background: #f4f4f9; margin: 0; padding: 20px; }
+        #map { height: 75vh; width: 100%; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .controls { margin-top: 15px; }
+        button { padding: 12px 25px; font-size: 16px; background: #ffcb05; color: #3b4cca; font-weight: bold; border: none; border-radius: 5px; cursor: pointer; box-shadow: 0 2px 4px rgba(0,0,0,0.2); }
+        button:hover { background: #c7a004; }
+        button:disabled { background: #cccccc; color: #666666; cursor: not-allowed; }
+        nav {text-align: right; padding: 10px 5px;}
+
+        /* --- Styles de la Pop-up (Modale) --- */
+        .modal {
+            display: none; /* Cachée par défaut */
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        .close-btn {
+            position: absolute;
+            right: 15px;
+            top: 10px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #aaa;
+            cursor: pointer;
+        }
+        .close-btn:hover { color: #000; }
+        .modal-content img {
+            width: 250px;
+            height: 250px;
+            margin: 0px 0px 10px 0px;
+        }
+        .modal-content p {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 50px;
+        }
+
+        /* --- Styles des boutons menu--- */
+        .menu-btn {
+            padding: 10px 15px;
+            margin: 5px;
+            background: #ffcb05; 
+            color: #3b4cca;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+        }
+        .menu-btn:hover {
+            background: #c7a004; 
+        }
+    </style>
+</head>
+<body>
+    <nav>
+    <a href="/pokedex" class="menu-btn">Ouvrir le Pokédex</a>
+    <a href="/regles" class="menu-btn">Règles du jeu</a>
+    <a href="/credits" class="menu-btn">Crédits</a>
+    </nav>
+
+    <h1>Choisis une position sur la carte et cherche un Pokémon</h1>
+    <div id="map"></div>
+    
+    <div class="controls">
+        <p>Position sélectionnée : <span id="coords">Aucune</span></p>
+        <button id="validate" disabled>Chercher un Pokémon ici</button>
+    </div>
+
+    <!-- Fenêtre Pop-up (Modale) -->
+    <div id="pokemonModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close-btn">&times;</span>
+            <img id="pokemonImg" src="" alt="Pokémon">
+            <p id="pokemonText">Description du Pokémon</p>
+            <button id="closeModalBtn">Fermer</button>
+        </div>
+    </div>
+
+    <!-- JS d'OpenLayers -->
+    <script src="https://cdn.jsdelivr.net/npm/ol@v8.2.0/dist/ol.js"></script>
+    <script>
+        // Initialisation de la carte
+        var map = new ol.Map({
+            target: 'map',
+            layers: [
+                new ol.layer.Tile({
+                    source: new ol.source.XYZ({
+                        url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+                        // URL 100% libre OpenStreetMap (remplacer l'URL ci-dessus) : https://tile.openstreetmap.org/{z}/{x}/{y}.png
+                        maxZoom: 17
+                    })
+                })
+            ],
+            view: new ol.View({
+                center: ol.proj.fromLonLat([1.888334, 46.603354]),
+                zoom: 5,
+                maxZoom: 17
+            })
+        });
+
+        let selectedCoords = null;
+        let isSearching = false; // variable pour bloquer le bouton
+        const vectorSource = new ol.source.Vector();
+        const vectorLayer = new ol.layer.Vector({ source: vectorSource });
+        map.addLayer(vectorLayer);
+
+        // Gestion du clic sur la carte
+        map.on('click', function(evt) {
+            if (isSearching) return;
+
+            var coord = ol.proj.toLonLat(evt.coordinate);
+            selectedCoords = { lon: coord[0], lat: coord[1] };
+
+            document.getElementById('coords').innerText = 
+                `Latitude: ${selectedCoords.lat.toFixed(5)}, Longitude: ${selectedCoords.lon.toFixed(5)}`;
+            
+            vectorSource.clear();
+            var marker = new ol.Feature({
+                geometry: new ol.geom.Point(evt.coordinate)
+            });
+            vectorSource.addFeature(marker);
+
+            document.getElementById('validate').removeAttribute('disabled');
+        });
+
+        // Éléments de la modale
+        const modal = document.getElementById('pokemonModal');
+        const closeModalSpan = document.getElementById('closeModal');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+
+        // Fonction pour fermer la modale
+        function closeModal() {
+            modal.style.display = 'none';
+        }
+
+        closeModalSpan.addEventListener('click', closeModal);
+        closeModalBtn.addEventListener('click', closeModal);
+
+        // Fermer aussi si on clique en dehors de la boîte blanche
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Validation et envoi des coordonnées à Flask
+        document.getElementById('validate').addEventListener('click', function() {
+            if (!selectedCoords || isSearching) return;
+            
+            isSearching = true;
+            const btn = document.getElementById('validate');
+            btn.disabled = true;
+            btn.innerText = "Recherche en cours...";
+
+            const data = {
+                latitude: selectedCoords.lat,
+                longitude: selectedCoords.lon
+            };
+
+            fetch('/save-coords', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(data),
+            })
+            .then(response => response.json())
+            .then(result => {
+                console.log('Succès:', result);
+                
+                // Injection des données reçues de Python dans la modale
+                document.getElementById('pokemonImg').src = result.image_url;
+                document.getElementById('pokemonText').innerText = result.text;
+                
+                // Affichage de la modale
+                modal.style.display = 'flex';
+            })
+            .catch((error) => {
+                console.error('Erreur:', error);
+                alert("Erreur lors de la transmission des coordonnées.");
+            })
+            .finally(() => {
+                isSearching = false;
+                btn.disabled = false;
+                btn.innerText = "Chercher un Pokémon ici";
+            });
+        });
+    </script>
+</body>
+</html>

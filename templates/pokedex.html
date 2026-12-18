@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Pokédex</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 25px;
+            padding: 10px 20px;
+            background-color: #ffcb05;
+            color: #3b5ba9;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            border: 2px solid #3b5ba9;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .back-btn:hover {
+            background-color: #3b5ba9;
+            color: #ffcb05;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 15px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card.captured {
+            border: 2px solid #4CAF50;
+        }
+        .card.uncaptured {
+            opacity: 0.5;
+            border: 2px dashed #ccc;
+        }
+        .card img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+        .card h3 {
+            margin: 10px 0 0 0;
+            font-size: 14px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mon Pokédex</h1>
+    <a href="/" class="back-btn">Retourner à la Carte</a>
+    
+    <div class="grid">
+        {% for en, info in pokedex.items() %}
+        <div class="card {% if info.captured %}captured{% else %}uncaptured{% endif %}"
+            title="Environnement : {{ info.environnement }}&#10;Météo : {{ info.meteo }}">
+
+            <!-- Affiche l'image enregistrée ou l'image par défaut 0.png -->
+            <img src="{{ info.image_url }}" alt="Pokémon">
+            
+            <!-- Affiche le nom français si capturé, sinon "?" -->
+            <h3>{% if info.captured %}{{ info.name_fr }}{% else %}?{% endif %}</h3>
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
