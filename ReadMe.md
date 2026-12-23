@@ -26,7 +26,7 @@ Ce projet est réalisé dans le cadre d'un cours à des fins pédagogiques. Il s
 | API Open-Meteo | Obtenir la météo actuelle du lieu sélectionné | https://open-meteo.com/en/docs |
 | API PokéAPI | Récupérer l’image du Pokémon à partir de son nom | https://pokeapi.co/v2 |
 | OpenLayers | Bibliothèque JavaScript qui permet de gérer l'affichage et les interactions avec la carte | https://openlayers.org/en/v8.2.0/apidoc/ |
-| Tuile d'imagerie satellite d'Esri | Fournit les images du monde pour afficher la carte interactive dans l'interface | https://developers.arcgis.com/rest/services-reference/enterprise/map-tile/ |
+| Tuiles d'imagerie satellite d'Esri | Fournit les images du monde pour afficher la carte interactive dans l'interface | https://developers.arcgis.com/rest/services-reference/enterprise/map-tile/ |
 | Flask (`app.py`) | Permet de lancer un serveur en local pour déployer le jeu. Il va également permettre l'échange de données entre l'interface et les scripts Python | https://flask.palletsprojects.com/en/stable/quickstart/ |
 | FastAPI (`api.py`) | Permet d'interroger le jeu via une API sans passer par l'interface | https://fastapi.tiangolo.com/fr/tutorial/first-steps/ |
 
